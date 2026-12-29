@@ -1,0 +1,9 @@
+{
+  "payment_hard_disabled": true,
+  "payment_function_not_invoked_in_test_mode": true,
+  "test_banner_present": true,
+  "static_turn_credentials_removed": true,
+  "turn_edge_function_configured_by_server": true,
+  "inline_script_count": 18,
+  "checks_note": "Static checks only; does not verify Supabase backend, provider-side TURN revocation, camera, WebRTC, or live payment behavior."
+}
